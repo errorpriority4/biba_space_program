@@ -1,0 +1,26 @@
+# Build artifacts
+build/
+cmake-build-*/
+out/
+
+# Compiled artefacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime
+*.log
+LOGS.txt.tmp
